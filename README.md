@@ -287,6 +287,6 @@ https://www.linkedin.com/in/harsh-awasthi-181761331/
 
 <div align="center">
 
-Made with ❤️ using React, Node.js, Express & MySQL
+Made with ❤️ using Chai,Music and sleep
 
 </div>
