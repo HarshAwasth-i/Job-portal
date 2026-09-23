@@ -9,7 +9,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-Styled-38B2AC?logo=tailwind-css)
 ![Vercel](https://img.shields.io/badge/Frontend-Vercel-black?logo=vercel)
 ![Render](https://img.shields.io/badge/Backend-Render-46E3B7?logo=render)
-
+ 
 ### A Modern Full-Stack Job Portal Platform
 
 Search jobs, apply for opportunities, manage applications, and connect recruiters with job seekers through an intuitive web application.
